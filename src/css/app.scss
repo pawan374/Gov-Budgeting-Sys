@@ -7,9 +7,15 @@ body {
 }
 
 .page-container {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 16px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 16px 0;
+}
+
+.q-page {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
 }
 
 .gov-card {
